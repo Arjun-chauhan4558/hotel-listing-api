@@ -1,0 +1,34 @@
+@hotel_api_HostAddress = http://localhost:5007
+ 
+
+###
+
+GET {{hotel_api_HostAddress}}/api/hotel
+
+###
+
+POST {{hotel_api_HostAddress}}/api/hotel
+Content-Type: application/json
+
+{
+  //Hotel
+}
+###
+
+GET {{hotel_api_HostAddress}}/api/hotel/{{id}}
+
+###
+
+PUT {{hotel_api_HostAddress}}/api/hotel/{{id}}
+Content-Type: application/json
+
+{
+  //Hotel
+}
+
+###
+
+@id=1
+DELETE {{hotel_api_HostAddress}}/api/hotel/{{id}}
+
+###
